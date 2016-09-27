@@ -21,6 +21,20 @@
 
 ## About Car Lease project
 
+### Method
+- Create
+    - Create vehicle 
+- Regulator → Manufacturer
+    - Set vehicle template	
+- Manufacturer → Dealership
+    - Transfer vehicle to dealership
+- Dealership → Lease Company	
+    - Transfer vehicle to Lease Company
+- Lease Company → Leasee
+    - Lease vehicle to user
+- Leasee → Scrap Merchant
+    - Scrap vehicle
+
 ### Client Side
 - [car-lease-demo/Client_Side](https://github.com/PhyrexTsai/car-lease-demo/tree/master/Client_Side)
 - client side to handle the web view and using javascript to render html.
@@ -36,15 +50,10 @@
 - [car-lease-demo/Server_Side](https://github.com/PhyrexTsai/car-lease-demo/tree/master/Server_Side)
 - receive client side request than response calculate result from chaincode, blockchain, etc.
 
-#### admin
-
-#### blockchain
-
-#### configuration
-
-#### log
-
-#### tools
+### app.js
+- Includes all REST APIs.
+- Define all method on car lease, also can use REST APIs do CRUD.
+- Trace code via `/Server_Side` with `CRUD`
 
 ## Reference
 
