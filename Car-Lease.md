@@ -9,8 +9,11 @@
 - client side to handle the web view and using javascript to render html.
 
 #### html
+- Render page view, and declare javascript which used in this page.
 
 #### JavaScript
+- Using jQuery
+- Handle the dynamic data, and animation rendering.
 
 ### Server Side
 - [car-lease-demo/Server_Side](https://github.com/PhyrexTsai/car-lease-demo/tree/master/Server_Side)
